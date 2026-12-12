@@ -1,4 +1,4 @@
-# CISS Copiloto de Compras
+# Copiloto de Compras
 
 > Estudo de caso. Código, base de conhecimento e credenciais são proprietários e não são publicados.
 
